@@ -72,7 +72,7 @@ h2{font-size:clamp(36px,3.55vw,50px);margin:14px 0 36px}
 h3{font-size:clamp(23px,2vw,29px);letter-spacing:-.038em;line-height:1.2}
 h4{font-size:17px;font-weight:600;color:var(--blue);margin-top:7px;letter-spacing:-.01em}
 article p{color:var(--muted);margin:12px 0 0;max-width:680px}
-#experience,#education{display:grid;grid-template-columns:34% 1fr;gap:4%}
+#experience,#education,#community{display:grid;grid-template-columns:34% 1fr;gap:4%}
 .job{justify-content:space-between;align-items:baseline;gap:15px}
 time{font-size:14px;white-space:nowrap;color:#526580;font-weight:500}
 .history{padding-left:12px;margin-top:6px}
@@ -119,7 +119,7 @@ footer h2{margin-bottom:20px}
 .highlights .i{width:29px;height:29px}
 .highlights span{font-size:13px}
 .bio{padding-right:20px}
-#experience,#education{grid-template-columns:30% 1fr}
+#experience,#education,#community{grid-template-columns:30% 1fr}
 .job{align-items:flex-start;flex-direction:column;gap:6px}
 }
 @media(max-width:950px){
@@ -160,7 +160,7 @@ h1{font-size:clamp(46px,12.4vw,76px);margin:12px 0}
 .highlights a,.highlights a+a{flex-direction:row;align-items:center;gap:18px;border:0;padding:0;margin:auto;width:min(335px,100%)}
 .highlights b{font-size:17px}
 .highlights span{max-width:none;font-size:14px}
-#experience,#education,.feature,.pair,.skillgrid{display:block}
+#experience,#education,#community,.feature,.pair,.skillgrid{display:block}
 .history article{padding-left:26px}
 .feature dl{margin-top:22px}
 .card+.card{margin-top:20px}
@@ -220,6 +220,8 @@ dd{font-size:21px}
 }
 @media(max-width:720px){.showcase{grid-template-columns:1fr}.description{padding:24px}.art svg{height:115px}}
 @media(max-width:360px){.description{padding:18px}.project-links a{font-size:14px}}
+
+#community .certificate:hover{text-decoration:underline;text-underline-offset:4px}
 </style></head>
 <body id="top">
 <a class="skip" href="#experience">Skip to experience</a>
@@ -261,7 +263,7 @@ dd{font-size:21px}
 <div class="history">
 <article><div class="job"><h3>NanoStruct GmbH</h3><time>Dec 2024 – May 2026</time></div>
 <h4>Software Engineer · Working student</h4>
-<p>I built React interfaces that connected to hardware through REST APIs. I also tested fixes and helped automate builds and deployments with Docker and GitHub Actions.</p>
+<p>I led frontend development for Alice, a prototype that controls Raman spectroscopy equipment for bacterial detection. I designed the React architecture, connected instrument controls to REST APIs and helped automate releases with Docker and GitHub Actions.</p>
 <ul><li>React</li><li>REST APIs</li><li>Docker</li><li>GitHub Actions</li></ul></article>
 <article><div class="job"><h3>INCLUSYS</h3><time>May – Aug 2024</time></div>
 <h4>Software Engineering Intern</h4><p>I translated Figma designs into reusable React Native components and worked with designers and engineers to test and refine mobile interactions.</p>
@@ -276,7 +278,7 @@ dd{font-size:21px}
 <div class="section-title"><span><svg aria-hidden="true" class="i code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg> Selected work</span><h2>Research &amp; projects</h2></div>
 <article class="feature" id="paper">
 <div><div class="label"><svg aria-hidden="true" class="i paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Zm0 0v6h5M9 12h6m-6 5h6"/></svg> CVPR Workshops · MAI 2026</div><h3>MobileAgeNet</h3>
-<p>How accurately can a small model estimate age from a face on a phone? I co-authored a study that measured the trade-off between prediction accuracy, model size and inference time.</p>
+<p>How accurately can a small model estimate age from a face on a phone? As first author, I evaluated how a compact model balanced prediction accuracy, size and inference time. We tested age estimates on UTKFace and measured latency on a mobile device.</p>
 <a href="https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kumar_MobileAgeNet_Lightweight_Facial_Age_Estimation_for_Mobile_Deployment_CVPRW_2026_paper.html">Read the paper <svg aria-hidden="true" class="i arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <dl><div><dt>Mean absolute error</dt><dd>4.65 years</dd></div><div><dt>Model parameters</dt><dd>3.23M</dd></div><div><dt>Average latency on test device</dt><dd>14.4 ms</dd></div></dl></article>
 <div class="showcase">
@@ -332,6 +334,17 @@ dd{font-size:21px}
 <div class="skillgrid"><article><svg aria-hidden="true" class="i code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg><h3>Web &amp; mobile</h3><p>TypeScript, JavaScript, React, React Native, Next.js, NestJS, Kotlin, Flask, REST APIs</p></article>
 <article><svg aria-hidden="true" class="i chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg><h3>Machine learning</h3><p>Python, PyTorch, OpenCV, scikit-learn, NumPy, TensorFlow Lite</p></article>
 <article><svg aria-hidden="true" class="i stack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 10-5 10 5-10 5-10-5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg><h3>Infrastructure &amp; data</h3><p>Docker, GitHub Actions, Git, Azure, PostgreSQL, MongoDB</p></article></div></section>
+<div class="wash"><section id="community" class="wrap block">
+<div class="section-title"><span><svg aria-hidden="true" class="i users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2c0-6 14-6 14 0v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg> Beyond engineering</span><h2>Community &amp; leadership</h2></div>
+<div class="schools">
+<article><div class="job"><h3>GitNation Foundation</h3><time>Jun 2026</time></div>
+<h4>Conference volunteer · Amsterdam, Netherlands</h4>
+<p>I volunteered with the organizing team for JSNation, React Summit and Web Engineering Summit.</p></article>
+<article><div class="job"><h3>CGC Jhanjeri</h3><time>2018 – 2021</time></div>
+<h4>Event manager &amp; class representative · Punjab, India</h4>
+<p>I organized campus events with student teams, represented the college at events and served as class representative.</p></article>
+<a class="certificate" href="https://www.linkedin.com/in/arun-kumar-361238149/details/volunteering-experiences/"><svg aria-hidden="true" class="i linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.5 8.5v10H8v-10Zm1.75-5.3a1.95 1.95 0 1 0 0 3.9 1.95 1.95 0 1 0 0-3.9Zm4 5.3v10h3.3v-5.2c0-2.9 3.5-3.3 3.5 0v5.2h3.2v-6c0-4.9-4.7-5.3-6.75-2.6V9.5Z"/></svg> Volunteering on LinkedIn <svg aria-hidden="true" class="i arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div></section></div>
 </main>
 <footer id="contact"><div class="wrap">
 <div class="section-title"><span><svg aria-hidden="true" class="i mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> Contact</span><h2>Get in touch</h2></div>
